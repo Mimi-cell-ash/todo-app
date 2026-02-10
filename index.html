@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="program.css" />
+  </head>
+
+  <body>
+
+    <main class="page">
+  <p class="title">Things to do</p>
+
+ 
+  <section class="card add-card">
+    <div class="input-wrapper">
+      <input
+        class="todo-input"
+        placeholder="What do you need to do?"
+      />
+      
+      <button class="save-btn">
+        <span class="icon">
+          <span class="plus">+</span>
+          <span class="spinner"></span>
+        </span>
+        <span class="label">SAVE</span>
+      </button>
+    </div>
+  </section>
+  
+  <section class="card list-card"></section>
+  
+  <div class="reset-wrapper">
+  <button class="reset-btn"> 🔄 Reset </button>
+</div>
+  
+  <p class="empty">Nothing to do</p>
+</main>
+
+    <script src="todo-app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,188 @@
+.title{
+  text-align: center;
+  font-size: x-large;
+  font-weight: normal;
+  margin-bottom: 16px;
+}
+
+.card {
+  max-width: 600px;
+  width: 100%;
+  padding: 15px 25px 30px;
+  border: 1px solid #e5e5e5;
+  border-radius: 1%;
+  background-color: white;
+  margin-bottom: 24px; 
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+  gap: 24px; 
+}
+
+.input-wrapper{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+  margin-top: 16px;
+  
+}
+
+.todo-input{
+  flex: 1;
+  padding: 9px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.todo-input:focus{
+  outline: none;
+  border-color: #66afe9;
+  box-shadow: 0 0 0 1px #66afe9;
+}
+
+.save-btn{
+  background-color: white;
+  color: #777;
+  border: 1px solid #cfcfcf;
+  border-radius: 1px;
+  padding: 9px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  
+}
+
+.empty{
+  margin-top: 12px;
+  text-align: center;
+  color: black;
+  font-size: x-large;
+  font-weight: normal;
+}
+
+.icon{
+  position: relative;
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.plus{
+  font-size: 18px;
+  line-height: 1;
+}
+
+.spinner{
+  display: none;
+  width: 16px;
+  height: 16px;
+  border: 3px solid transparent;
+  border-top-color: #000;
+  border-radius: 50%;
+}
+
+.save-btn.loading .plus{
+  display: none;
+}
+
+.save-btn.loading .spinner{
+  display: inline-block;
+  animation: spin 0.8s linear infinite;
+}
+  
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.list-card{
+  display:none;
+}
+
+.todo-item{
+  border: 1px solid #e5e5e5;
+  border-radius: 5px;
+  padding: 12px 14px;
+  font-size: medium;
+  background-color: white;
+  flex: 1;
+}
+
+.todo-item-wrapper{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.todo-item:focus{
+  outline: none;
+  border-color: #66afe9;
+  box-shadow: 0 0 0 1px #66afe9;
+}
+
+
+.edit-btn{
+  background-color: white;
+  border:  1px solid #e5e5e5;
+  padding: 11px 15px;
+  gap: 12px;
+  color: #777
+}
+
+.delete-btn{
+  background-color: white;
+  border:  1px solid #e5e5e5;
+  padding: 11px 15px;
+  gap: 12px;
+  color: #777
+}
+
+.notification{
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: lightgreen;
+  color: black;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.reset-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #6aa9ff;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  display: none;
+}
+
+.reset-wrapper {
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+
+}
